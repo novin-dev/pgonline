@@ -1,0 +1,44 @@
+@import "tailwindcss";
+
+:root {
+  --font-inter: "Inter Variable";
+  --font-jakarta: "Plus Jakarta Sans Variable";
+  --pg-navy: #172b4d;
+  --pg-navy-deep: #0f1d36;
+  --pg-navy-muted: #4a5d7a;
+  --pg-orange: #ffb547;
+  --pg-orange-hover: #f5a32b;
+  --pg-bg-soft: #f4f7fb;
+  --pg-green: #29b887;
+  --pg-white: #ffffff;
+  --pg-border: #dce4ee;
+}
+
+@theme inline {
+  --color-navy: var(--pg-navy);
+  --color-orange: var(--pg-orange);
+  --color-soft: var(--pg-bg-soft);
+  --color-fresh: var(--pg-green);
+  --font-sans: var(--font-inter), ui-sans-serif, system-ui, sans-serif;
+  --font-heading: var(--font-jakarta), var(--font-inter), ui-sans-serif, system-ui, sans-serif;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: var(--pg-bg-soft);
+  color: var(--pg-navy);
+  font-family: var(--font-inter), ui-sans-serif, system-ui, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+h1,
+h2,
+h3,
+h4,
+.font-heading {
+  font-family: var(--font-jakarta), var(--font-inter), ui-sans-serif, system-ui, sans-serif;
+}
